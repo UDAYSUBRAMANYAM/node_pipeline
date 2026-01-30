@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/node_pipeline/static/css/main.8874874c.css",
+    "main.js": "/node_pipeline/static/js/main.274a6209.js",
+    "static/media/bootstrap-icons.woff?": "/node_pipeline/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/node_pipeline/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/node_pipeline/index.html",
+    "main.8874874c.css.map": "/node_pipeline/static/css/main.8874874c.css.map",
+    "main.274a6209.js.map": "/node_pipeline/static/js/main.274a6209.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8874874c.css",
+    "static/js/main.274a6209.js"
+  ]
+}
