@@ -1,0 +1,41 @@
+.base-node {
+  width: 220px;
+  background-color: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  color: #e5e7eb;
+  font-size: 13px;
+  overflow: visible;
+}
+
+.base-node__header {
+  padding: 8px 10px;
+  background-color: #020617;
+  border-bottom: 1px solid #1e293b;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.base-node__title {
+  font-weight: 600;
+}
+
+.base-node__delete {
+  color: #94a3b8;
+  background: transparent;
+  border: none;
+  padding: 0;
+  line-height: 1;
+}
+
+.base-node__delete:hover {
+  color: #f87171;
+}
+
+.base-node__body {
+  padding: 10px;
+}
+.base-node__body--relative {
+  position: relative;
+}

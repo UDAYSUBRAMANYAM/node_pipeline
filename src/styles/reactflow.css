@@ -1,0 +1,47 @@
+.react-flow {
+  background-color: #020617;
+}
+
+.react-flow__background {
+  background-color: #020617;
+}
+
+.react-flow__controls {
+  background-color: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+}
+
+.react-flow__controls-button {
+  background-color: #020617;
+  color: #e5e7eb;
+  border-bottom: 1px solid #1e293b;
+}
+
+.react-flow__controls-button:hover {
+  background-color: #0f172a;
+}
+.flow-wrapper {
+  width: 100%;
+  height: 100%;
+}
+
+.react-flow__minimap {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.react-flow__minimap-mask {
+  fill: rgba(59, 130, 246, 0.15);
+}
+
+.react-flow__minimap-node {
+  fill: #22c55e; 
+  stroke: none;
+}
+.react-flow__handle {
+  pointer-events: all ;
+  z-index: 1000;
+}
